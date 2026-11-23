@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Skill Log｜美容師アシスタントの練習記録</title>
+<meta name="description" content="美容師アシスタントのための練習記録アプリ。施術前と施術後の写真、項目ごとの点数、先輩の指摘を1回の練習ごとに残し、点数の推移を技術ごとに見られます。iPhone向け。">
+<link rel="canonical" href="https://hsmty1.github.io/beautyskilllog/">
+<meta name="theme-color" content="#5B4A8B">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beauty Skill Log｜美容師アシスタントの練習記録">
+<meta property="og:description" content="施術前と施術後の写真、項目ごとの点数、先輩の指摘を練習ごとに残す iPhone アプリ。">
+<meta property="og:url" content="https://hsmty1.github.io/beautyskilllog/">
+<meta property="og:image" content="https://hsmty1.github.io/beautyskilllog/assets/icon.png">
+<meta name="apple-itunes-app" content="app-id=6752817465">
+<style>
+:root{
+  --accent:#5B4A8B;
+  --on-accent:#FFFFFF;
+  --bg:#F2F1F6;
+  --surface:#FFFFFF;
+  --text:#1C1A24;
+  --muted:#66626F;
+  --line:#DCD9E3;
+  --maxw:720px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --accent:#A99BD6;
+    --on-accent:#1A1529;
+    --bg:#141318;
+    --surface:#1E1D24;
+    --text:#ECEAF1;
+    --muted:#A29EAC;
+    --line:#34323C;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.8;
+  font-size:16px;
+}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+header{padding:48px 0 32px}
+.app{display:flex;gap:18px;align-items:center}
+.app img{width:84px;height:84px;border-radius:19px;flex:none}
+.app h1{font-size:26px;line-height:1.35;margin:0}
+.app p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.lead{margin:24px 0 0;font-size:17px}
+.store{display:inline-block;margin-top:20px;background:var(--accent);color:var(--on-accent);
+  text-decoration:none;font-weight:600;padding:12px 22px;border-radius:12px}
+section{padding:28px 0;border-top:1px solid var(--line)}
+h2{font-size:20px;margin:0 0 14px}
+ul.facts{margin:0;padding:0;list-style:none}
+ul.facts li{padding:12px 0;border-bottom:1px solid var(--line)}
+ul.facts li:last-child{border-bottom:none}
+ul.facts b{display:block;font-size:16px}
+ul.facts span{color:var(--muted);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.shots img{width:100%;border-radius:14px;border:1px solid var(--line)}
+@media (max-width:520px){.shots{grid-template-columns:repeat(2,1fr)}.shots img:nth-child(3){display:none}}
+table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:13px}
+tr:last-child td{border-bottom:none}
+.note{color:var(--muted);font-size:14px;margin:10px 0 0}
+details{background:var(--surface);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 0;color:var(--text)}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer a{margin-right:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="app">
+    <img src="assets/icon.png" alt="" width="84" height="84">
+    <div>
+      <h1>Beauty Skill Log</h1>
+      <p>美容師アシスタントの練習記録</p>
+    </div>
+  </div>
+  <p class="lead">ウィッグやカットモデルでの練習を、1回ごとに記録する iPhone アプリです。施術前と施術後の写真、項目ごとの点数、先輩に言われたことを一緒に残し、点数の推移を技術ごとに見返せます。</p>
+  <a class="store" href="https://apps.apple.com/jp/app/id6752817465">App Store で見る</a>
+</header>
+
+<section>
+  <h2>できること</h2>
+  <ul class="facts">
+    <li><b>写真</b><span>正面・左右・後ろなど6方向まで。施術前と施術後を並べたり、重ねてずらしたりして比べられます。</span></li>
+    <li><b>項目ごとの点数</b><span>カットならベースライン・ブロッキングなど、技術ごとのチェック項目に1〜10点をつけます。</span></li>
+    <li><b>先輩の指摘</b><span>言われたことを記録に残し、直せたら印をつけます。同じモデルの次の練習で前回の指摘が出ます。</span></li>
+    <li><b>点数の推移</b><span>技術ごと・項目ごとにグラフで見られます。</span></li>
+    <li><b>モデルと予約</b><span>カットモデルの情報と練習の予約をカレンダーで管理し、予約の日に通知します。</span></li>
+    <li><b>AIコーチ</b><span>記録と写真をもとに、次に練習することを提案します。続けて質問もできます。</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>画面</h2>
+  <div class="shots">
+    <img src="assets/shot1.jpg" alt="施術前と施術後の写真を4方向で並べた記録の画面" loading="lazy">
+    <img src="assets/shot2.jpg" alt="技術ごとの点数の推移を表したグラフの画面" loading="lazy">
+    <img src="assets/shot3.jpg" alt="チェック項目ごとの点数を表した評価の画面" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <h2>プラン</h2>
+  <table>
+    <tr><th></th><th>無料</th><th>ベーシック</th><th>プロ</th></tr>
+    <tr><td>練習記録</td><td>月10件</td><td>無制限</td><td>無制限</td></tr>
+    <tr><td>写真</td><td>4方向</td><td>6方向</td><td>6方向</td></tr>
+    <tr><td>AIコーチ</td><td>3回</td><td>月15回</td><td>月60回</td></tr>
+    <tr><td>モデルの予約管理</td><td>—</td><td>○</td><td>○</td></tr>
+    <tr><td>iCloud 同期・PDF書き出し</td><td>—</td><td>○</td><td>○</td></tr>
+    <tr><td>広告</td><td>あり</td><td>なし</td><td>なし</td></tr>
+  </table>
+  <p class="note">料金と無料体験の期間は App Store の表示をご確認ください。解約は iPhone の「設定」→ 自分の名前 →「サブスクリプション」から行えます。</p>
+</section>
+
+<section>
+  <h2>よくある質問</h2>
+  <details>
+    <summary>機種変更のとき、記録を引き継げますか</summary>
+    <p>有料プランで iCloud 同期をオンにしておくと、同じ Apple アカウントの新しい iPhone に記録と写真が引き継がれます。同期の状態はメニューの iCloud 同期の下に表示されます。</p>
+  </details>
+  <details>
+    <summary>AIコーチには何が送られますか</summary>
+    <p>相談したときだけ、練習の記録（技術・点数・振り返り・指摘）と、相談する記録の写真が分析のため外部のAIサービス（Anthropic社）に送られます。先輩の名前の欄は送らずに置き換えます。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
+  </details>
+  <details>
+    <summary>無料プランの記録が上限に達しました</summary>
+    <p>上限を超えて保存しようとした記録は「記録途中」に残ります。翌月になると続きから記録できます。有料プランにするとその場で完了できます。</p>
+  </details>
+  <details>
+    <summary>データを消したい</summary>
+    <p>メニューの設定から、すべての練習データを削除できます。iCloud 同期を使っていた場合は、iPhone の「設定」→ 自分の名前 →「iCloud」からも削除できます。</p>
+  </details>
+  <details>
+    <summary>購入したのに有料プランになりません</summary>
+    <p>ペイウォール下の「購入を復元」を押してください。直らない場合は、下のアドレスに購入日と症状をお知らせください。</p>
+  </details>
+</section>
+
+<section>
+  <h2>お問い合わせ</h2>
+  <p>不具合やご要望は <a href="mailto:ex241126yr241126@gmail.com?subject=Beauty%20Skill%20Log">ex241126yr241126@gmail.com</a> までお送りください。お使いの iPhone の機種と iOS のバージョン、起きたことを書いていただけると調べやすくなります。</p>
+</section>
+
+<footer>
+  <a href="privacy/">プライバシーポリシー</a><a href="terms/">利用規約</a><a href="https://hsmty1.github.io/">開発者トップ</a>
+</footer>
+
+</div>
+</body>
+</html>
