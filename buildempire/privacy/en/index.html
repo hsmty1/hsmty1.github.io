@@ -54,7 +54,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 
 <header class="wrap">
   <h1>BUILD EMPIRE<br>Privacy Policy</h1>
-  <p class="meta">Last updated: 6 October 2026</p>
+  <p class="meta">Last updated: 10 December 2026</p>
   <p class="lang"><a href="../">日本語</a>　|　<a href="../../">About BUILD EMPIRE</a></p>
 </header>
 
@@ -64,7 +64,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
   <h2>Introduction</h2>
   <p>K.H.App ("the developer") publishes the app <strong>BUILD EMPIRE: Construction</strong> ("the app") for iPhone and iPad (App Store) and for Android (Google Play). This policy explains how information is handled in the app. <strong>Where the iPhone/iPad and Android versions differ, each section says so.</strong> <strong>This page covers this app only</strong>; the developer's other apps each have their own terms.</p>
   <div class="box">
-    <p><strong>In short:</strong> the app never receives anything that identifies you — no name, email address, phone number, postal address or date of birth. Text you type inside the game, such as your company name or the names of your buildings, is never sent to the developer either.</p>
+    <p><strong>In short:</strong> the app never receives anything that identifies you — no name, email address, phone number, postal address or date of birth. Text you type inside the game, such as your company name or the names of your buildings, is never sent to the developer either (unless you choose to attach your save to a bug report; see section 2).</p>
   </div>
 </section>
 
@@ -76,13 +76,14 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
     <li>Contacts, photos, camera, microphone or calendar — the app never asks for these permissions</li>
     <li>Precise location (GPS)</li>
     <li>Health data</li>
-    <li>Text you enter in the game, such as company, project or staff names</li>
+    <li>Text you enter in the game, such as company, project or staff names (unless you attach your save to a bug report)</li>
   </ul>
 </section>
 
 <section>
   <h2><span class="n">2</span>Save data</h2>
   <p>Your save data — company name, cash, sites, headcount and the rest of your progress — is stored <strong>on your device</strong>. There is no developer server, and the developer never receives your saves.</p>
+  <p><strong>Bug reports with your save (iPhone and iPad):</strong> “Report with your save attached” in the menu compresses the save you are playing and attaches it to a new message in your email app. You decide on that screen whether to send it. Only if you send it does the developer receive that save (including text you entered in the game, such as your company and president names) and the email address it was sent from. Saves received this way are used only to look into and fix the problem, and are not passed to anyone else. To have one deleted, contact us at the address in section 10.</p>
   <p><strong>iPhone and iPad:</strong> so that a new phone or a lost device does not cost you years of progress, a copy is also kept in <strong>Apple's iCloud</strong> (key-value storage). This is Apple's own mechanism, and the copy is <strong>shared only between your own devices signed in to the same Apple ID</strong>. The developer cannot read it. If you are not signed in to iCloud, nothing is synced and your save stays on the device alone.</p>
   <p><strong>Android:</strong> saves stay on your device and iCloud is not used. If <strong>Google backup</strong> (Android's own backup) is turned on in your device settings, Android stores the app's data in your Google account and restores it to a new device signed in to the same account. This is Google's own mechanism and the developer cannot read it.</p>
   <p><strong>Deleting your data:</strong> deleting a save from the "Save data" screen on the title screen removes <strong>both the file on your device and the copy in iCloud</strong>. Uninstalling the app alone may leave the iCloud copy behind, so delete your saves inside the app first if you want everything gone. On Android, a copy left in Google backup can be deleted from your device settings (Google → Backup).</p>
@@ -107,19 +108,22 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 <section>
   <h2><span class="n">4</span>Analytics (Firebase Analytics)</h2>
   <p><strong>iPhone and iPad only. The Android version does not use Firebase Analytics and sends none of the events below.</strong></p>
-  <p>To learn which features are used and where people stop playing — which is how updates get prioritised — the app uses <strong>Firebase Analytics</strong> (Google LLC). These are the only events sent:</p>
+  <p>To learn which features are used and where people stop playing — which is how updates get prioritised — the app uses <strong>Firebase Analytics</strong> (Google LLC). The main events are:</p>
   <table>
     <tr><th><code>game_start</code></th><td>A new company was founded (difficulty, founder trait)</td></tr>
     <tr><th><code>tutorial_done</code></th><td>The introduction was finished</td></tr>
     <tr><th><code>project_start</code></th><td>A job was won (tier; design or construction)</td></tr>
     <tr><th><code>stage_up</code></th><td>A stage was reached (month, completed jobs)</td></tr>
     <tr><th><code>store_view</code></th><td>The store screen was opened</td></tr>
-    <tr><th><code>purchase</code></th><td>Premium was purchased (no amount, no payment details)</td></tr>
+    <tr><th><code>purchase</code></th><td>Premium was newly purchased (amount, currency and product; no payment details)</td></tr>
+    <tr><th><code>premium_on</code></th><td>Premium became active (purchase, restore or the check at launch)</td></tr>
+    <tr><th><code>attribution</code></th><td>Whether the app was installed through an Apple Ads advert (see below)</td></tr>
     <tr><th><code>run_end</code></th><td>How a company ended (world number one, bankruptcy…)</td></tr>
     <tr><th><code>session_end</code></th><td>The screen you were on when you closed the app, and your progress</td></tr>
     <tr><th><code>fatal</code>, <code>recovered</code>, <code>jserror</code></th><td>Error reports (where processing stopped, a short error message, and the game month), used only to fix bugs</td></tr>
   </table>
-  <p>Every one of these consists of <strong>numbers and a few fixed words</strong> (such as the difficulty name). Nothing you typed is included. They are treated as statistics that do not identify you.</p>
+  <p>Every one of these consists of <strong>numbers and a few fixed words</strong> (such as the difficulty name). Nothing you typed is included. The app also records, in the same form, that screens or features were used (for example, opening the update notes or the store, or starting a scenario). They are treated as statistics that do not identify you.</p>
+  <p><strong>Apple Ads performance (iPhone and iPad):</strong> to see whether advertising pays for itself, the app uses Apple’s AdServices to learn whether it was installed through an Apple Ads advert and, if so, the campaign, ad group and keyword IDs. This is analysed together with the events above (whether Premium was bought, and the amount). It does not use the advertising identifier (IDFA) and does not ask for tracking permission. It contains nothing that identifies you, and it is not combined with other companies’ data for advertising or sold.</p>
   <p>See also: <a href="https://firebase.google.com/policies/analytics">Firebase and privacy</a></p>
 </section>
 
@@ -131,7 +135,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 
 <section>
   <h2><span class="n">6</span>Sharing with third parties</h2>
-  <p>Except where required by law, the developer does not share or sell your information to third parties. Google (AdMob, Firebase Analytics, Google Play, Android backup) and Apple (iCloud, App Store) handle information under their own policies in order to provide those services.</p>
+  <p>Except where required by law, the developer does not share or sell your information to third parties. Google (AdMob, Firebase Analytics, Google Play, Android backup) and Apple (iCloud, App Store, Apple Ads) handle information under their own policies in order to provide those services.</p>
 </section>
 
 <section>
