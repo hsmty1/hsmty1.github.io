@@ -57,7 +57,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 
 <header class="wrap">
   <h1>HOTEL EMPIRE<br>Privacy Policy</h1>
-  <p class="meta">Effective: 24 October 2026</p>
+  <p class="meta">Effective: 24 October 2026 / Revised: 22 December 2026</p>
   <p class="lang"><a href="../">日本語</a>　|　<a href="../../">About HOTEL EMPIRE</a></p>
 </header>
 
@@ -93,7 +93,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 
 <section>
   <h2><span class="n">3</span>Advertising (Google AdMob)</h2>
-  <p>When you play for free, the app shows advertising from <strong>Google AdMob</strong> (Google LLC) as <strong>a banner at the bottom of the screen</strong>. There are no video or full-screen adverts.</p>
+  <p>When you play for free, the app shows advertising from <strong>Google AdMob</strong> (Google LLC) as <strong>a banner at the bottom of the screen</strong>. There is also an optional <strong>video advert</strong>, played only when you choose to watch one to redraw the hotel listings (up to twice a day).</p>
   <p>To serve these adverts, Google may collect the following from your device. It is handled under Google's own privacy policy, and the developer does not receive any of it individually.</p>
   <ul>
     <li>Device type, OS version, language and country</li>
@@ -102,7 +102,7 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
     <li>An approximate region inferred from your IP address</li>
   </ul>
   <p><strong>Tracking permission:</strong> before the advertising SDK starts, the app shows the iOS App Tracking Transparency prompt. If you choose "Ask App Not to Track", no tracking using the advertising identifier takes place. <strong>Your choice makes no difference to the game itself.</strong> You can change it at any time under Settings → Privacy &amp; Security → Tracking.</p>
-  <p>Buying the one-off <strong>Premium</strong> upgrade <strong>removes the banner</strong>.</p>
+  <p>Buying the one-off <strong>Premium</strong> upgrade <strong>removes the banner</strong> and lets you redraw the listings without watching an advert.</p>
   <p>See also: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> / <a href="https://support.google.com/admob/answer/6128543">AdMob and privacy</a></p>
 </section>
 
@@ -110,17 +110,25 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
   <h2><span class="n">4</span>Analytics (Firebase Analytics)</h2>
   <p>To learn how far people get and where they stop playing — which is how updates get prioritised — the app uses <strong>Firebase Analytics</strong> (Google LLC). These are the only events sent:</p>
   <div class="tbl"><table>
+    <tr><th><code>title_view</code></th><td>Opened the title screen</td></tr>
     <tr><th><code>game_start</code></th><td>Started a game (difficulty)</td></tr>
+    <tr><th><code>tut_step</code></th><td>How far you got in the first guide</td></tr>
     <tr><th><code>tutorial_done</code></th><td>Finished the first guide (whether it was skipped)</td></tr>
     <tr><th><code>stage_up</code></th><td>Moved up a stage (the new stage)</td></tr>
     <tr><th><code>goal_done</code></th><td>Completed one of a stage's goals (which goal)</td></tr>
     <tr><th><code>world_top</code></th><td>Became number one in the world</td></tr>
+    <tr><th><code>crisis_warn</code></th><td>A low-cash warning appeared (how close it is, and the kind of reason)</td></tr>
     <tr><th><code>run_end</code></th><td>A company went bankrupt (the kind of reason)</td></tr>
+    <tr><th><code>rehab</code></th><td>Rebuilt a company (how many times)</td></tr>
+    <tr><th><code>scn_start</code>, <code>scn_clear</code>, <code>scn_fail</code></th><td>Started, cleared or missed a scenario (which scenario, months taken, the kind of reason)</td></tr>
     <tr><th><code>first_buy</code> etc.</th><td>Reached an early milestone: owned the first hotel (<code>first_buy</code>), had the first month in profit (<code>first_profit</code>), reached month 6 / 12 / 24 / 60 (<code>month_6</code>, <code>month_12</code>, <code>month_24</code>, <code>month_60</code>). Once each per company</td></tr>
     <tr><th><code>store_view</code></th><td>Opened the purchase screen (where it was opened from)</td></tr>
-    <tr><th><code>jserror</code></th><td>An unexpected error occurred (where it happened, and a short description of the error)</td></tr>
+    <tr><th><code>purchase</code></th><td>Bought or restored Premium (which screen it was opened from). The amount is not sent</td></tr>
+    <tr><th><code>upd_view</code>, <code>upd_tap</code></th><td>Saw or tapped a new-version notice (the version number)</td></tr>
+    <tr><th><code>month_slow</code>, <code>month_stuck</code></th><td>Advancing a month took long or stopped (time taken, number of hotels and builds, save size)</td></tr>
+    <tr><th><code>jserror</code>, <code>fatal</code></th><td>An unexpected error occurred (where it happened, and a short description of the error)</td></tr>
   </table></div>
-  <p>Each event also carries your current stage, the in-game month, whether you have Premium, and the difficulty. All of these are <strong>numbers and short fixed words</strong>. The company or hotel names you type, and the contents of your save, are never sent; neither is whether or for how much you made a purchase. They are treated as statistics that do not identify you. Firebase also records an anonymous per-app identifier, device model, OS, country, language and app launches on its own.</p>
+  <p>Each event also carries your current stage, the in-game month, whether you have Premium, and the difficulty. Apart from the short error description, all of these are <strong>numbers and short fixed words</strong>. The company or hotel names you type, and the contents of your save, are never sent; neither is the amount of any purchase. They are treated as statistics that do not identify you. Firebase also records an anonymous per-app identifier, device model, OS, country, language and app launches on its own.</p>
   <p>See also: <a href="https://firebase.google.com/policies/analytics">Firebase and privacy</a></p>
   <p>To report a problem, please email the address at the bottom of this page.</p>
 </section>
@@ -128,13 +136,14 @@ footer p{color:var(--dim);font-size:13px;margin:0 0 8px}
 <section>
   <h2><span class="n">5</span>Game Center (optional)</h2>
   <p>The app lets you compare records with other players on Apple's <strong>Game Center</strong> leaderboards. <strong>Taking part is optional</strong>: the app never asks you to sign in at launch, and the whole game is playable without it. The leaderboards are under ☰ Menu → "Compete with players worldwide".</p>
-  <p>If you are signed in to Game Center, the app sends <strong>only these numbers</strong> to Apple's Game Center. There is a separate board for each difficulty (Standard, Hard and Extreme); companies played on Easy are not sent.</p>
+  <p>If you are signed in to Game Center, the app sends <strong>only the following</strong> to Apple's Game Center. There is a separate board for each difficulty (Standard, Hard and Extreme); companies played on Easy are not sent.</p>
   <div class="tbl"><table>
     <tr><th>System-wide revenue</th><td>The revenue of your whole hotel group</td></tr>
     <tr><th>Equity</th><td>Your company's equity</td></tr>
     <tr><th>Headcount</th><td>The number of people working across your group</td></tr>
     <tr><th>Market cap</th><td>Market capitalisation (listed companies only)</td></tr>
     <tr><th>Stage 6</th><td>How many months it took to reach Stage 6</td></tr>
+    <tr><th>Achievements</th><td>Which achievements you have earned</td></tr>
   </table></div>
   <p>Leaderboards show your Game Center nickname. <strong>The company name you chose in the game is not sent.</strong> This information is handled under Apple's privacy policy.</p>
 </section>
