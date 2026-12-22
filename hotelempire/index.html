@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HOTEL EMPIRE｜一軒のホテルから、世界一のホテルグループへ</title>
-<meta name="description" content="一軒のホテルから世界一のホテルグループを目指す、完全ターン制の経営シミュレーション。客室の値段を決め、人を育て、ブランドを作り、新築で増やす。EMPIRE シリーズ第3弾。iPhone・iPad向け・基本無料。">
+<meta name="description" content="一軒のホテルから世界一のホテルグループを目指す、完全ターン制の経営シミュレーション。宿泊料金を決め、人を育て、ブランドを作り、新築で増やす。EMPIRE シリーズ第3弾。iPhone・iPad向け・基本無料。">
 <link rel="canonical" href="https://hsmty1.github.io/hotelempire/">
 <meta name="theme-color" content="#0E0C0B">
 <link rel="icon" href="assets/icon.png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HOTEL EMPIRE">
 <meta property="og:title" content="HOTEL EMPIRE｜一軒のホテルから、世界一のホテルグループへ">
-<meta property="og:description" content="客室の値段を決め、人を育て、ブランドを作る。景気と訪日客の波を読む、完全ターン制のホテル経営シミュレーション。">
+<meta property="og:description" content="宿泊料金を決め、人を育て、ブランドを作る。景気と訪日客の波を読む、完全ターン制のホテル経営シミュレーション。">
 <meta property="og:url" content="https://hsmty1.github.io/hotelempire/">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
@@ -28,7 +28,7 @@
   "operatingSystem": "iOS 15.0以降",
   "applicationCategory": "GameApplication",
   "url": "https://hsmty1.github.io/hotelempire/",
-  "description": "一軒のホテルから世界一のホテルグループを目指す、完全ターン制の経営シミュレーション。客室の値段を決め、人を育て、ブランドを作り、新築で増やしていきます。",
+  "description": "一軒のホテルから世界一のホテルグループを目指す、完全ターン制の経営シミュレーション。宿泊料金を決め、人を育て、ブランドを作り、新築で増やしていきます。",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
 }
 </script>
@@ -55,6 +55,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--link)}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
 section{padding:44px 0}
+section.wrap{padding:44px 20px 0}
 .sec-head{margin:0 0 22px}
 .sec-head .eyebrow{
   display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;
@@ -89,9 +90,16 @@ h2{font-size:clamp(21px,4.6vw,28px);margin:0 0 6px;letter-spacing:.01em;line-hei
 .feats{display:grid;gap:14px;grid-template-columns:1fr}
 @media(min-width:720px){.feats{grid-template-columns:repeat(2,1fr)}}
 .feat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
-  border-left:3px solid var(--gold);box-shadow:var(--shadow)}
+  box-shadow:var(--shadow)}
 .feat h3{margin:0 0 5px;font-size:16.5px}
 .feat p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.75}
+
+/* ── 画面 ── */
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:720px){.shots{grid-template-columns:repeat(4,1fr)}}
+.shot figure{margin:0}
+.shot img{width:100%;border-radius:12px;border:1px solid var(--line-2);background:var(--surface-2)}
+.shot figcaption{margin-top:7px;font-size:12px;color:var(--dim);text-align:center}
 
 /* ── 料金 ── */
 .plans{display:grid;gap:14px;grid-template-columns:1fr}
@@ -117,7 +125,7 @@ details p:last-child{margin-bottom:2px}
 details b{color:var(--text)}
 
 /* ── 締め ── */
-.cta{text-align:center;border-top:1px solid var(--line-2);
+.cta{margin-top:44px;text-align:center;border-top:1px solid var(--line-2);
   background:radial-gradient(90% 120% at 50% 0%,var(--gold-soft),transparent 70%)}
 .cta h2{margin-bottom:16px}
 footer{padding:32px 0 52px;text-align:center;color:var(--dim);font-size:13px;border-top:1px solid var(--line-2)}
@@ -132,8 +140,8 @@ footer .back{display:inline-block;margin-bottom:10px}
     <img class="icon" src="assets/icon.png" alt="" width="108" height="108">
     <h1>HOTEL EMPIRE</h1>
     <p class="catch">一軒のホテルから、世界一のホテルグループへ。</p>
-    <p class="sub">客室の値段を決め、人を育て、ブランドを作り、新築で増やしていく。<br>
-      建てる BUILD EMPIRE、持つ CITY EMPIRE に続く EMPIRE シリーズ第3弾。今度は運営する側の経営シミュレーションです。</p>
+    <p class="sub">宿泊料金を決め、人を育て、ブランドを作り、新築で増やしていく。<br>
+      建設会社の BUILD EMPIRE、不動産会社の CITY EMPIRE に続く EMPIRE シリーズ第3弾。ホテルを運営する会社の経営シミュレーションです。</p>
     <p class="soon">公開準備中<br><span style="font-weight:500;font-size:13px">まだ App Store では公開していません（近日公開予定）</span></p>
     <p class="note">iPhone・iPad対応／iOS 15.0以降／基本プレイ無料／日本語・English</p>
   </div>
@@ -151,73 +159,92 @@ footer .back{display:inline-block;margin-bottom:10px}
     <div class="step"><div class="n">01</div><h3>買う</h3>
       <p>売りに出たホテルを、売主の事情を読み、交渉して手に入れます。</p></div>
     <div class="step"><div class="n">02</div><h3>運営</h3>
-      <p>客室の値段を決めて稼働率を上げ、総支配人と社員を育てます。</p></div>
+      <p>宿泊料金を決めて稼働率を上げ、総支配人と社員を育てます。</p></div>
     <div class="step"><div class="n">03</div><h3>増やす</h3>
       <p>自社ブランドを作り、新築を企画して出店します。</p></div>
     <div class="step"><div class="n">04</div><h3>広げる</h3>
-      <p>賃借・運営受託・フランチャイズで、自分のお金を使わずに軒数を増やします。</p></div>
+      <p>賃借・運営受託・フランチャイズで、建物を買わずに軒数を増やします。</p></div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="sec-head">
     <span class="eyebrow">とくちょう</span>
-    <h2>売上の芯は、客室単価 × 稼働率</h2>
+    <h2>売上は、客室単価 × 稼働率</h2>
   </div>
   <div class="feats">
-    <div class="feat"><h3>今夜の部屋は、今夜しか売れない</h3>
-      <p>値段を上げれば客は減り、下げれば単価が落ちます。売れ残った部屋は二度と売れません。景気と訪日客（為替）が波を打ち、季節で客足が変わる中で、ホテルごとの釣り合いを探します。</p></div>
+    <div class="feat"><h3>宿泊料金と稼働率</h3>
+      <p>宿泊料金を上げれば客は減り、下げれば評判と単価が落ちます。景気と訪日客（為替）、季節で客足が変わります。料金はホテルごとに自分で決めるか、総支配人に任せます。</p></div>
     <div class="feat"><h3>経営の形は4つ</h3>
-      <p>自分で持つ「所有直営」、建物を借りる「賃借」、オーナーから運営を任される「運営受託」、加盟店を募る「フランチャイズ」。段が上がるほど、自分のお金を使わずに客室を増やせます。</p></div>
+      <p>自分で持つ「所有直営」、建物を借りる「賃借」、オーナーから運営を任される「運営受託」、加盟店を募る「フランチャイズ」。STAGE が上がると選べる形が増えます。</p></div>
     <div class="feat"><h3>格は6段階、洋と和</h3>
-      <p>格1のエコノミーから、ビジネス、アッパー、ラグジュアリー、超高級、そして完全会員制まで。洋のホテルと和の旅館があります。</p></div>
-    <div class="feat"><h3>新築は、企画から開業まで</h3>
-      <p>場所と市場を調べ、格・室数・ブランドを決め、誰のお金で建てるかを選び、施工会社の相見積を取って開業します。外観は6案から選べます。</p></div>
-    <div class="feat"><h3>自社ブランドを育てる</h3>
-      <p>ブランドを作り、大浴場やスパなどの「売り」を決め、広告で認知度を上げます。買ったホテルもブランドに掛け替えられます。</p></div>
-    <div class="feat"><h3>格付けの星と、宴会場</h3>
+      <p>エコノミーから、ビジネス、アッパー、ラグジュアリー、超高級、完全会員制まで。洋のホテルと和の旅館があります。</p></div>
+    <div class="feat"><h3>新築</h3>
+      <p>場所と市場を調べ、格・室数・ブランドを決め、誰のお金で建てるかを選び、施工会社の相見積を取って開業します。客室の構成と館内施設、外観（3案。プレミアムは6案）も選べます。</p></div>
+    <div class="feat"><h3>自社ブランド</h3>
+      <p>大浴場やスパなどの「売り」を決め、広告で認知度を上げます。買ったホテルもブランドに掛け替えられます。</p></div>
+    <div class="feat"><h3>格付けの星と宴会場</h3>
       <p>年に1度、ホテルガイドが星を発表します。星には評判だけでなく、腕のいい料理長と総支配人が要ります。宴会場を造れば、婚礼で売るか法人宴会で売るかを選べます。</p></div>
-    <div class="feat"><h3>近所の競合、幹部の引き抜き合戦</h3>
-      <p>自社のホテルの近くに、他社が開業を予告してきます。売上が見込めなければ、相手は撤退していきます。腕のいい総支配人と料理長には他社から声がかかり、逆に他社の幹部を引き抜くこともできます。</p></div>
+    <div class="feat"><h3>近所の競合と幹部の引き抜き</h3>
+      <p>自社のホテルの近くに、他社が開業を予告してきます。総支配人と料理長には他社から声がかかり、こちらから引き抜くこともできます。</p></div>
     <div class="feat"><h3>会員・上場・M&amp;A・海外</h3>
-      <p>会員プログラム、株式上場、M&amp;A。海外は7地域で、南半球は季節が逆。国内と海外を両方持つと、為替の振れが打ち消し合います。</p></div>
-    <div class="feat"><h3>台風・地震には、保険で備える</h3>
-      <p>台風や地震は実在の地名を中心に、まわりの宿を休業させます。保険に入るかどうかも経営の判断です。</p></div>
-    <div class="feat"><h3>地名は実在、地図に並ぶ</h3>
-      <p>国内と海外の実在の地名の地図に、あなたのホテルが格の色のピンで並びます。</p></div>
-    <div class="feat"><h3>206社と競い、頂点へ</h3>
-      <p>世界ランキングの206社を下から抜いていきます。世界一になっても、上位の会社の追い上げと新興勢力が待っています。実績は52個。</p></div>
-    <div class="feat"><h3>数字が、ちゃんと合う</h3>
-      <p>減価償却・法人税・キャッシュフローまで入った収支報告書。ホテルごとの収支も見られます。課金に関係なく全部見られます。</p></div>
+      <p>会員プログラム、株式上場、M&amp;A。上場したあとは中期経営計画を発表し、定例取締役会で年の方針を決めます。海外は7地域で、南半球は季節が逆です。</p></div>
+    <div class="feat"><h3>ホテルの売り方は4つ</h3>
+      <p>すぐ売る、上乗せして売りに出す、入札にかける、まとめて投資家へ売る。</p></div>
+    <div class="feat"><h3>台風・地震と保険</h3>
+      <p>台風や地震で、まわりのホテルが休業することがあります。保険に入るかどうかも決めます。</p></div>
+    <div class="feat"><h3>実在の地名の地図</h3>
+      <p>国内と海外の実在の地名の地図に、自分のホテルが格の色のピンで並びます。</p></div>
+    <div class="feat"><h3>206社の世界ランキング</h3>
+      <p>傘下売上で順位を競います。世界一になったあとは、軌道・月面・火星のホテル（STAGE9 まで）と、次の社長でもう一周する「代替わり」があります。実績は60個です。</p></div>
+    <div class="feat"><h3>シナリオと自由に遊ぶ</h3>
+      <p>決まった状況から期限までに目標を目指すシナリオが4本。「自由に遊ぶ」では、開始資金や社員数、難易度の項目を自分で決めて始められます。</p></div>
+    <div class="feat"><h3>収支報告書</h3>
+      <p>減価償却・法人税・キャッシュフローまで入った報告書が毎月出ます。ホテルごとの収支も見られます。</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">がめん</span>
+    <h2>ゲームの画面</h2>
+  </div>
+  <div class="shots">
+    <div class="shot"><figure><img src="assets/shot-1.jpg" alt="ホームの画面。旗艦ホテルと、対応が要ること" width="400" height="869" loading="lazy"><figcaption>ホーム</figcaption></figure></div>
+    <div class="shot"><figure><img src="assets/shot-2.jpg" alt="ホテルの画面。稼働率・客室単価・評価額" width="400" height="869" loading="lazy"><figcaption>ホテル</figcaption></figure></div>
+    <div class="shot"><figure><img src="assets/shot-3.jpg" alt="出店の画面。建設中の新築と土地" width="400" height="869" loading="lazy"><figcaption>出店</figcaption></figure></div>
+    <div class="shot"><figure><img src="assets/shot-4.jpg" alt="経営の画面。人事・銀行・ブランド・上場などのメニュー" width="400" height="869" loading="lazy"><figcaption>経営</figcaption></figure></div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="sec-head">
     <span class="eyebrow">りょうきん</span>
-    <h2>基本無料で、最後まで遊べます</h2>
-    <p>月額はありません。買い切りのプレミアムは、一度のお支払いで以後ずっとお使いいただけます。</p>
+    <h2>基本無料。買い切りのプレミアムがあります</h2>
+    <p>月額はありません。プレミアムは、一度のお支払いで以後ずっとお使いいただけます。</p>
   </div>
   <div class="plans">
     <div class="plan">
       <h3>無料</h3>
-      <p class="price">バナー広告あり</p>
+      <p class="price">広告あり</p>
       <ul>
-        <li><b>STAGE6・世界一まで到達できます。</b>遊べる範囲に制限はありません</li>
-        <li>「どこに出すか・いくらで売るか・何人で回すか・誰に任せるか」という本筋の判断はすべて無料</li>
-        <li>収支報告書も、課金に関係なく全部見られます</li>
+        <li><b>STAGE7・世界一まで</b>遊べます</li>
+        <li>シナリオは3本</li>
+        <li>出店・宿泊料金・人員配置・総支配人への一任は、すべて無料</li>
+        <li>収支報告書も全部見られます</li>
       </ul>
     </div>
     <div class="plan pro">
       <h3>プレミアム（やり込みモード）</h3>
       <p class="price">買い切り／広告なし</p>
       <ul>
-        <li><b>作り込む</b>：ホテルの改名・幹部の名前と役職名（洋と和は別々に）・ブランド名を自由に・新築の外観の B案</li>
-        <li><b>値付けを詰める</b>：平日と土日祝の値段を別々に・料飲や売店などの付帯の単価</li>
-        <li><b>会員プログラム</b>：ランク・還元率・特典・提携・会員限定料金（STAGE4〜）</li>
-        <li><b>上場</b>：配当性向と自社株買い</li>
+        <li><b>STAGE8・9</b>（月面と火星）と、シナリオ「疫病のあとの再起」</li>
+        <li><b>作り込む</b>：ホテル・幹部・役職・ブランドの名前／ブランドのロゴ／新築の外観のB案／有名建築家への設計依頼</li>
+        <li><b>値付けを細かく決める</b>：料金区分ごと・日ごとの宿泊料金／宿泊プラン／キャンセル規定／会員プログラム／配当性向と自社株買い</li>
+        <li><b>運営を細かく決める</b>：支配人の研修の方針／料飲・宴会・婚礼の単価と量／運営受託の契約の交渉</li>
+        <li><b>人と給与</b>：等級ごとの月給／賞与の月数／役員・執行役員の報酬</li>
       </ul>
-      <p class="foot">有利な出物や有利な融資、先出しの情報が出るものではありません。判断をより細かく詰めるための層です。</p>
+      <p class="foot">有利な売り物件や融資、先出しの情報が出るものではありません。</p>
     </div>
   </div>
 </section>
@@ -259,12 +286,12 @@ footer .back{display:inline-block;margin-bottom:10px}
 
   <details>
     <summary>広告は消せますか？</summary>
-    <p>広告は画面の下のバナーだけです。買い切りのプレミアムをご購入いただくと、バナー広告が消えます。動画広告はありません。</p>
+    <p>広告は、画面の下のバナーと、売り物件を入れ替えるときに自分で選んで見る動画広告（1日2回まで）です。買い切りのプレミアムをご購入いただくと、バナーが消え、入れ替えも広告を見ずにできます。</p>
   </details>
 
   <details>
     <summary>ほかのプレイヤーと競えますか？</summary>
-    <p>はい。<b>☰ メニュー →「世界のプレイヤーと競う」</b>から、Game Center のランキングで傘下売上・自己資本・在籍人数・時価総額・STAGE6 到達の速さを比べられます。難易度ごとの表で、「ふつう」以上が対象です。参加は任意で、サインインしなくてもゲームはすべて遊べます。</p>
+    <p>はい。<b>☰ メニュー →「世界のプレイヤーと競う」</b>から、Game Center のランキングで傘下売上・自己資本・在籍人数・時価総額・STAGE6 到達の速さを比べられます。難易度ごとの表で、「ふつう」以上が対象です（自由に遊ぶとシナリオは対象外）。参加は任意で、サインインしなくてもゲームはすべて遊べます。</p>
   </details>
 
   <details>
@@ -274,13 +301,13 @@ footer .back{display:inline-block;margin-bottom:10px}
 
   <details>
     <summary>要望を送りたいのですが</summary>
-    <p>ぜひお願いします。ページ下部の<b>お問い合わせ</b>からお送りください。</p>
+    <p>ページ下部の<b>お問い合わせ</b>か、アプリの <b>☰ メニュー</b>の「メールで不具合を報告する」からお送りください。</p>
   </details>
 </section>
 
 <section class="cta">
   <div class="wrap">
-    <h2>あなたの手で、ホテル帝国を。</h2>
+    <h2>近日公開</h2>
     <p class="soon">公開準備中<br><span style="font-weight:500;font-size:13px">まだ App Store では公開していません（近日公開予定）</span></p>
   </div>
 </section>
